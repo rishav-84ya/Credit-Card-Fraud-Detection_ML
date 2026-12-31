@@ -1,19 +1,32 @@
-<div align="center">
+![Animated illustration of Fraud detection](docs/project-motion.svg)
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:087F35&height=220&section=header&text=Credit%20Card%20Fraud%20Detection&fontSize=38&fontColor=FFFFFF&animation=fadeIn" alt="Credit Card Fraud Detection"/>
+# Credit card fraud detection
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=39FF88&center=true&vCenter=true&width=650&lines=Machine%20learning;Fraud%20detection;Notebook" alt="Machine learning | Fraud detection | Notebook"/>
+A random forest ranks transactions by their estimated probability of fraud. Start with class counts, compare transaction amounts and inspect the confusion matrix on a stratified holdout.
 
-| **Machine learning** | **Fraud detection** | **Notebook** |
-| :---: | :---: | :---: |
-| ![Project](https://img.shields.io/badge/PROJECT-000000?style=for-the-badge&labelColor=087F35) | ![Code](https://img.shields.io/badge/SOURCE-000000?style=for-the-badge&logo=github) | ![Lab](https://img.shields.io/badge/RISHAV-LAB-087F35?style=for-the-badge) |
+**[Open the notebook on GitHub](Untitled.ipynb)**
 
-</div>
+## Reproduce the experiment
+
+Supply **creditcard.csv** locally. It is absent from this repository. Use authorized anonymized numeric data with Amount and Class, where 0 means legitimate and 1 means fraud. Keep raw financial records private.
+
+From the repository root, run these commands in a fresh Python 3.12 environment.
+
+```sh
+python -m pip install jupyterlab numpy matplotlib seaborn scikit-learn pandas
+python -m jupyter lab "Untitled.ipynb"
+```
+
+Select the environment’s kernel and run the cells in order. The working directory should be the notebook’s folder.
+
+## Reading the result
+
+Look at recall for class 1 to see how many flagged cases the model recovers. Precision measures how many alerts are correct. The notebook also reports average precision across thresholds. A random split cannot establish performance on future transactions.
 
 ---
 
-# Credit Card Fraud Detection
-
-Machine learning · Fraud detection · Notebook
-
-[Browse project files](https://github.com/rishav-84ya/Credit-Card-Fraud-Detection_ML/tree/main).
+<p align="center">
+  <a href="https://github.com/rishav-84ya"><img src="https://raw.githubusercontent.com/rishav-84ya/rishav-84ya/main/art/rishav.png" width="54" height="54" alt="Rishav Chaurasiya pixel portrait"></a><br>
+  <strong>Rishav Chaurasiya</strong><br>
+  <a href="https://github.com/rishav-84ya">GitHub profile · @rishav-84ya</a> &nbsp; · &nbsp; <a href="https://github.com/rishav-84ya/Credit-Card-Fraud-Detection_ML">Repository</a> &nbsp; · &nbsp; <a href="https://github.com/rishav-84ya?tab=repositories">All projects</a>
+</p>
